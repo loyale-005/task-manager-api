@@ -1,0 +1,34 @@
+### Register
+POST http://localhost:8000/api/register
+Content-Type: application/json
+
+{
+  "name": "Loyola",
+  "email": "loyola@test.com",
+  "password": "password",
+  "password_confirmation": "password"
+}
+
+### Login
+POST http://localhost:8000/api/login
+Content-Type: application/json
+
+{
+  "email": "loyola@test.com",
+  "password": "password"
+}
+### Creer une tache
+POST http://localhost:8000/api/tasks
+Content-Type: application/json
+Authorization: Bearer 1|OodggU0CeyzVvQl2mrqz3mfaULsMsbfbLyBtMfU446d4d354
+
+{
+    "title": "Ma premiere tache",
+    "description": "Tester l'API Laravel",
+    "status": "todo",
+    "due_date": "2026-04-23"
+}
+
+### Lister les taches
+GET http://localhost:8000/api/tasks
+Authorization: Bearer 1|OodggU0CeyzVvQl2mrqz3mfaULsMsbfbLyBtMfU446d4d354
